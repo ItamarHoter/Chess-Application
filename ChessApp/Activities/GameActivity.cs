@@ -17,6 +17,7 @@ using ChessApp.Models;
 using ChessApp.Receivers;
 using ChessApp.Views;
 using AlertDialog = AndroidX.AppCompat.App.AlertDialog;
+using GameManager = ChessApp.Engine.GameManager;
 
 namespace ChessApp.Activities
 {

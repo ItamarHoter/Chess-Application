@@ -7,7 +7,7 @@ namespace ChessApp.Database
 {
     /// <summary>
     /// Manages SQLite read/write operations for match history (Rubric Section 7).
-    /// Requires NuGet package: sqlite-net-pcl
+    /// Requires NuGet packages: sqlite-net-pcl and SQLitePCLRaw.bundle_green
     /// </summary>
     public class DatabaseHelper
     {
@@ -15,6 +15,8 @@ namespace ChessApp.Database
 
         public DatabaseHelper()
         {
+            SQLitePCL.Batteries_V2.Init();
+
             string dbPath = Path.Combine(
                 Environment.GetFolderPath(Environment.SpecialFolder.Personal),
                 "chess_matches.db3");
